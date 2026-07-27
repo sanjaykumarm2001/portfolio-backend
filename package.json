@@ -1,0 +1,20 @@
+{
+  "name": "xublix-api",
+  "version": "1.0.0",
+  "description": "Vercel Serverless Backend API for Xublix Portfolio Contact Form",
+  "main": "api/submitInquiry.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "vercel dev"
+  },
+  "dependencies": {
+    "@vercel/node": "^3.2.14",
+    "firebase-admin": "^11.8.0",
+    "resend": "^3.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3"
+  },
+  "private": true
+}
